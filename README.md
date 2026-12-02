@@ -158,7 +158,8 @@ SMART_CITY_TRAFFIC_ANALYTICS/
 ├── src/
 │   └── Python analysis and processing scripts
 │
-├── Smart_City_Traffic_Safety_Analysis.ipynb
+├── notebooks/
+│   └── Smart_City_Traffic_Safety_Analysis.ipynb
 ├── Smart_City_Traffic_Analytics.pbix
 ├── Smart_City_Traffic_Safety_Analysis_Final_Report.docx
 ├── Smart_City_Traffic_Analytics_Presentation.pptx
@@ -185,7 +186,7 @@ Raw datasets and large intermediate files are kept outside the GitHub submission
 
 ## How to Explore the Project
 
-1. Open `Smart_City_Traffic_Safety_Analysis.ipynb` to explore the Python analysis.
+1. Open `notebooks/Smart_City_Traffic_Safety_Analysis.ipynb` to explore the Python analysis.
 2. Review the processed datasets in `data/processed/`.
 3. Open `Smart_City_Traffic_Analytics.pbix` using Power BI Desktop.
 4. Refer to the final report and presentation for methodology, findings, and recommendations.
