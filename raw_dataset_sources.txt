@@ -1,0 +1,61 @@
+﻿SMART CITY TRAFFIC & ROAD SAFETY ANALYTICS
+RAW DATASET SOURCES
+
+1. CHICAGO TRAFFIC CRASHES
+Source: City of Chicago Data Portal
+URL: https://data.cityofchicago.org/d/85ca-t3if
+Raw file: Traffic_Crashes_-_Crashes_20261201.csv
+Coverage: March 2013 to November 2026
+
+2. CHICAGO AVERAGE DAILY TRAFFIC COUNTS
+Source: City of Chicago Data Portal
+URL: https://data.cityofchicago.org/d/gc7y-n4xa
+Raw file: Average_Daily_Traffic_Counts_20261201.csv
+Note: Rolling 30-day average traffic counts, not real-time counts.
+
+3. HISTORICAL WEATHER DATA
+Source: Open-Meteo Historical Weather API
+URL: https://archive-api.open-meteo.com/
+Location: Chicago, Illinois, USA
+Coverage: June 11, 2024 to April 30, 2026
+Variables: Temperature, humidity, precipitation, wind speed and weather code.
+Raw file: chicago_weather.csv
+
+DATA NOTES
+Crash data covers a longer period than weather data. Weather comparisons must use the overlapping date range. Posted speed limit is not actual vehicle speed. Traffic segment counts are not unique citywide vehicle trips.
+
+4. ADDITIONAL STREET NETWORK DATA
+File: transportation_20261201.csv
+Contents: Chicago street network, road names, segment geometry,
+intersection references and road lengths.
+Usage: Collected as supplementary raw data but not used in
+the final analysis or dashboard.
+
+
+
+5. CHICAGO TRAFFIC TRACKER - HISTORICAL CONGESTION ESTIMATES
+Source: City of Chicago Data Portal
+Dataset: Traffic Tracker - Historical Congestion Estimates by Segment - 2024-2026
+Dataset ID: 4g9f-3jbs
+URL: https://data.cityofchicago.org/d/4g9f-3jbs
+API: https://data.cityofchicago.org/resource/4g9f-3jbs.json
+Coverage: June 11, 2024 to April 30, 2026
+Raw files: data/raw/congestion_monthly/
+Records downloaded: 701,785
+Variables: Date, segment ID, street, direction, segment length,
+estimated speed, bus count, message count and observation count.
+
+DATA LIMITATIONS AND PROCESSING NOTES
+- Congestion speed represents estimated segment speed, not the
+  actual speed of every individual vehicle.
+- January 19 and 20, 2025 have no source observations.
+- September 27 and October 20, 2025 have no traffic count
+  source observations.
+- Missing source dates are retained as missing values, not
+  replaced with zero.
+- Common analysis period across the four datasets:
+  June 11, 2024 to April 30, 2026.
+- Dataset licence and reuse terms should be checked on the
+  respective source portals before redistribution.
+- Supplementary transportation street-network data was not
+  included in the final analysis.

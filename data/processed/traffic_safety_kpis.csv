@@ -1,0 +1,27 @@
+dataset,metric,value,definition
+Accidents,Total Crashes,1117933.0,Number of cleaned crash records
+Accidents,Total Injuries,225093.0,Sum of reported injuries
+Accidents,Total Fatalities,1261.0,Sum of reported fatal injuries
+Accidents,Average Posted Speed Limit,28.42,Average posted speed limit; not measured vehicle speed
+Accidents,Peak Hour Crash Count,396001.0,Crashes during 7-9 AM and 4-6 PM
+Accidents,Peak Hour Share Percent,35.42,Share of crashes during defined peak hours
+Accidents,Missing Coordinate Records,8796.0,Records without latitude or longitude
+Accidents,Severity - NO INDICATION OF INJURY,952628.0,Crash records by most severe injury category
+Accidents,Severity - NONINCAPACITATING INJURY,90335.0,Crash records by most severe injury category
+Accidents,"Severity - REPORTED, NOT EVIDENT",53381.0,Crash records by most severe injury category
+Accidents,Severity - UNKNOWN,2417.0,Crash records by most severe injury category
+Accidents,Severity - INCAPACITATING INJURY,18011.0,Crash records by most severe injury category
+Accidents,Severity - FATAL,1161.0,Crash records by most severe injury category
+Traffic,Traffic Segment Records,1203880.0,Number of cleaned segment-level daily records
+Traffic,Unique Traffic Segments,2318.0,Distinct segment IDs
+Traffic,Average Segment Vehicle Count,8713.37,Average daily vehicle count per segment; source describes a rolling 30-day average
+Traffic,Sum of Segment Vehicle Counts,10489852626.0,Sum across segment records; not a unique citywide vehicle total
+Weather,Weather Hourly Records,16536.0,Number of hourly weather observations
+Weather,Average Temperature Celsius,10.76,Average hourly temperature
+Weather,Average Humidity Percent,72.05,Average relative humidity
+Weather,Total Precipitation MM,1704.3,Sum of hourly precipitation
+Weather,Average Wind Speed MPH,8.29,Average hourly wind speed
+Congestion,Average Estimated Segment Speed MPH,24.98,Mean of 701761 valid positive estimated segment-speed observations; not individual vehicle speed.
+Congestion,Average Estimated Segment Travel Time Minutes,1.3,Estimated as segment length divided by estimated segment speed multiplied by 60; not directly observed travel time.
+Traffic,Valid Segment Vehicle Count Observations,1203880.0,Number of valid daily segment-level vehicle count records.
+Congestion,Valid Positive Speed Observations,701761.0,Number of congestion records with positive estimated segment speed.

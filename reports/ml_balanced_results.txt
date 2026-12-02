@@ -1,0 +1,14 @@
+SMART CITY - BALANCED CRASH SEVERITY MODEL
+=======================================================
+Method: Gaussian and Categorical Naive Bayes
+Balancing: Equal class priors (50% each)
+Sample size: 120000
+Training records: 95999
+Testing records: 24001
+Accuracy: 0.6915
+
+NON-SEVERE: Precision=0.9936, Recall=0.6907, F1=0.8149
+SEVERE: Precision=0.0395, Recall=0.7407, F1=0.0750
+
+Confusion Matrix:
+{'NON-SEVERE': {'NON-SEVERE': 16297, 'SEVERE': 7299}, 'SEVERE': {'NON-SEVERE': 105, 'SEVERE': 300}}

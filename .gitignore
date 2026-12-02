@@ -1,0 +1,52 @@
+﻿# Python environment
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Raw source datasets - keep local
+data/raw/*
+
+# Large intermediate datasets - keep local
+data/processed/accidents_cleaned.csv
+data/processed/accidents_feature_engineered.csv
+data/processed/dashboard_accidents_data.csv
+data/processed/traffic_cleaned.csv
+data/processed/aligned/accidents_aligned.csv
+data/processed/aligned/congestion_aligned.csv
+data/processed/aligned/traffic_aligned.csv
+
+# Root-level duplicate dataset
+cleaned_traffic_safety_data.csv
+
+# Older dashboard backup
+Smart_City_Traffic_Safety_Dashboard.pbix
+
+# Backup and intermediate documents
+*_BACKUP.*
+*_CORRECTED.*
+*_PRE_DASHBOARD_BACKUP.*
+*_PRE_KPI_BACKUP.*
+*_KPI_UPDATED.*
+
+# Temporary files
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+
+# Older final-version backup files
+*_FINAL.*

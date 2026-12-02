@@ -1,0 +1,75 @@
+=================================================================
+SMART CITY TRAFFIC ANALYTICS - PROJECT SUMMARY
+=================================================================
+
+Cleaned Accidents: 1,117,933 records
+Feature Engineered Accidents: 1,117,933 records
+Cleaned Traffic: 1,203,880 records
+Cleaned Weather: 16,536 records
+Hourly Analysis: 24 records
+Day-wise Analysis: 7 records
+Weather Analysis: 6 records
+Monthly Analysis: 149 records
+Road Traffic Analysis: 154 records
+Dashboard Dataset: 1,117,933 records
+Road Risk Analysis: 1,681 records
+KPI Summary: 22 records
+
+MACHINE LEARNING
+-----------------------------------------------------------------
+
+ML_MODEL_RESULTS.TXT
+SMART CITY CRASH SEVERITY CLASSIFICATION
+=======================================================
+
+Algorithm: Gaussian and Categorical Naive Bayes
+Eligible records: 1115516
+Sampled records: 120000
+Training records: 95999
+Testing records: 24001
+
+Target: Severe vs Non-Severe
+Severe = Fatal or Incapacitating Injury
+Non-Severe = No Indication, Nonincapacitating,
+              or Reported, Not Evident
+
+Accuracy: 0.9827
+
+CLASSIFICATION METRICS
+NON-SEVERE      Precision: 0.9832  Recall: 0.9994  F1-score: 0.9913
+SEVERE          Precision: 0.1875  Recall: 0.0074  F1-score: 0.0143
+
+CONFUSION MATRIX
+Rows = Actual | Columns = Predicted
+{'NON-SEVERE': {'NON-SEVERE': 23583, 'SEVERE': 13}, 'SEVERE': {'NON-SEVERE': 402, 'SEVERE': 3}}
+
+LIMITATION:
+This is retrospective crash severity classification.
+It is not a live pre-crash prediction system.
+FIRST_CRASH_TYPE is event-related information.
+Results are based on a reproducible sample of records.
+
+ML_BALANCED_RESULTS.TXT
+SMART CITY - BALANCED CRASH SEVERITY MODEL
+=======================================================
+Method: Gaussian and Categorical Naive Bayes
+Balancing: Equal class priors (50% each)
+Sample size: 120000
+Training records: 95999
+Testing records: 24001
+Accuracy: 0.6915
+
+NON-SEVERE: Precision=0.9936, Recall=0.6907, F1=0.8149
+SEVERE: Precision=0.0395, Recall=0.7407, F1=0.0750
+
+Confusion Matrix:
+{'NON-SEVERE': {'NON-SEVERE': 16297, 'SEVERE': 7299}, 'SEVERE': {'NON-SEVERE': 105, 'SEVERE': 300}}
+
+PROJECT NOTE
+-----------------------------------------------------------------
+Accident counts represent recorded crash records.
+Traffic vehicle counts are rolling 30-day segment averages.
+Posted speed limit is not measured vehicle speed.
+Road risk is a project-defined screening threshold.
+Weather coverage is limited to June 2024-April 2026.
+ML classification is retrospective, not live prediction.
